@@ -1,0 +1,97 @@
+/* GarHEN113 modern theme - dark glass + PS Plus gold */
+* { -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; }
+body {
+  background: #04060d !important;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  color: #fff;
+}
+.mainContainer {
+  background:
+    radial-gradient(1100px 620px at 18% -5%, rgba(255,180,0,0.16), rgba(255,180,0,0) 60%),
+    radial-gradient(950px 560px at 88% 108%, rgba(0,110,255,0.14), rgba(0,110,255,0) 60%),
+    linear-gradient(180deg, #070b18 0%, #04060d 100%) !important;
+}
+#initial-screen, #exploit-main-screen { background: transparent !important; }
+header {
+  background: rgba(5,8,16,0.55) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+/* Hero */
+.garhen-hero { text-align: center; margin: 6px 0 14px 0; animation: garhenFloat 5s ease-in-out infinite; }
+.garhen-logo-img { width: 104px; height: 104px; filter: drop-shadow(0 0 26px rgba(255,185,0,0.45)); }
+.garhen-title {
+  font-size: 44px; font-weight: 800; letter-spacing: 2px; margin: 4px 0 2px 0; line-height: 1.1;
+  background: linear-gradient(180deg, #FFE27A 0%, #F5A300 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+}
+.garhen-subtitle { text-transform: uppercase; letter-spacing: 4px; font-size: 12px; color: rgba(255,255,255,0.55); margin: 0; }
+@keyframes garhenFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+/* PS button */
+#ps-logo-container {
+  background: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,190,60,0.38);
+  box-shadow: 0 22px 55px rgba(0,0,0,0.55), inset 0 0 46px rgba(255,170,0,0.16);
+  animation: garhenPulse 2.8s ease-in-out infinite;
+}
+@keyframes garhenPulse {
+  0%,100% { box-shadow: 0 22px 55px rgba(0,0,0,0.55), inset 0 0 38px rgba(255,170,0,0.12), 0 0 0 rgba(255,170,0,0); }
+  50% { box-shadow: 0 22px 55px rgba(0,0,0,0.55), inset 0 0 55px rgba(255,170,0,0.22), 0 0 42px rgba(255,170,0,0.28); }
+}
+#ps-logo path { fill: #FFC733 !important; }
+#pslogo { outline: none; cursor: pointer; }
+/* Glass cards */
+#choosejb-initial, #exploit-status-panel, #about-popup, #settings-popup, #theme-popup {
+  background: rgba(13,18,32,0.78) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.09) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5) !important;
+}
+/* Single GarHEN113 pill */
+#nexHEN-label-initial, #nexHEN-label-exploit {
+  background: linear-gradient(180deg, #FFD94D, #F5A300) !important;
+  border: 1px solid rgba(255,255,255,0.4) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 12px 32px rgba(245,163,0,0.35);
+}
+#nexHEN-label-initial span, #nexHEN-label-exploit span { color: #231600 !important; font-weight: 800 !important; }
+#nexHEN-label-initial input, #nexHEN-label-exploit input { accent-color: #231600; }
+/* Primary buttons gold */
+.bg-blue-600 {
+  background: linear-gradient(180deg, #FFD94D, #F5A300) !important;
+  color: #231600 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 12px 32px rgba(245,163,0,0.32);
+  font-weight: 800;
+}
+.hover\:bg-blue-700:hover { background: linear-gradient(180deg, #FFE27A, #FFB300) !important; }
+button { border-radius: 999px; }
+#exploitRun { border-radius: 999px !important; padding-left: 28px !important; padding-right: 28px !important; }
+/* Console */
+#DebugConsole {
+  background: rgba(0,0,0,0.55) !important;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+}
+/* Headings */
+h2, h3 { letter-spacing: 0.3px; }
+#state { color: #FFD94D; }
+/* Form elements */
+select {
+  background: rgba(255,255,255,0.07) !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+}
+input[type="radio"] { accent-color: #F5A300; }
+/* Scrollbar */
+.mainContainer::-webkit-scrollbar { width: 10px; }
+.mainContainer::-webkit-scrollbar-track { background: rgba(255,255,255,0.04); }
+.mainContainer::-webkit-scrollbar-thumb { background: rgba(245,163,0,0.45); border-radius: 999px; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(245,163,0,0.45); border-radius: 999px; }
