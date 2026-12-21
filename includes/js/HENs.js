@@ -9,7 +9,7 @@ var GOLDHEN_VERSIONS = {
 
 var GOLDHEN_DEFAULT = 'GHv2.4b19'; // Latest
 var HEN_BASE_PATH   = './includes/payloads/HEN/';
-var DEFAULT_HEN     = "GoldHEN";
+var DEFAULT_HEN     = "nexHEN";
 
 function GoldHEN() {
     var version = storage.getString('GHVer', GOLDHEN_DEFAULT);
@@ -31,13 +31,8 @@ function nexHEN() {
 }
 
 function chooseHEN() {
-    if (user.currentJbFlavor === 'PS4HEN') {
-        PS4HEN();
-    } else if (user.currentJbFlavor === 'nexHEN'){
-        nexHEN();
-    } else {
-        GoldHEN();
-    }
+    // GarHEN113: single flavor host - always load GarHEN (patched nexHEN) payload
+    nexHEN();
 }
 
 function setGoldHENVer(value) {
